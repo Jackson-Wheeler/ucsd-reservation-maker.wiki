@@ -5,8 +5,8 @@
 ## MacOS arm64 (New M-Chip - Apple Silicon)
 [file link](https://github.com/Jackson-Wheeler/ucsd-reservation-maker/blob/v1.0/builds/dist/mac-arm.zip)
 
-## Windows amd64 (64-bit)
+## Window (64-bit)
 [file link](https://github.com/Jackson-Wheeler/ucsd-reservation-maker/blob/v1.0/builds/dist/win-64.zip)
 
-## Linux amd64 (64-bit)
+## Linux (64-bit)
 [file link](https://github.com/Jackson-Wheeler/ucsd-reservation-maker/blob/v1.0/builds/dist/linux-64.zip)
