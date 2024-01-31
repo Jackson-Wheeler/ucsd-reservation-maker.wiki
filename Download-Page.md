@@ -6,7 +6,7 @@
 [file link](https://github.com/Jackson-Wheeler/ucsd-reservation-maker/blob/v1.0/builds/dist/mac-arm.zip)
 
 ## Windows (64-bit)
-[file link](https://github.com/Jackson-Wheeler/ucsd-reservation-maker/blob/92672b11aa81b22ebef9bd5a03bb388cf09b8ea5/builds/dist/win-64.zip)
+[file link](https://github.com/Jackson-Wheeler/ucsd-reservation-maker/blob/v1.0/builds/dist/win-64.zip)
 
 ## Linux (64-bit)
-[file link](https://github.com/Jackson-Wheeler/ucsd-reservation-maker/blob/92672b11aa81b22ebef9bd5a03bb388cf09b8ea5/builds/dist/linux-64.zip)
+[file link](https://github.com/Jackson-Wheeler/ucsd-reservation-maker/blob/v1.0/builds/dist/linux-64.zip)
