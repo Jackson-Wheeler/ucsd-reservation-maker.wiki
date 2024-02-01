@@ -107,3 +107,18 @@ It's time to run our program!
 
 **Summary**: run `make-reservation` from the terminal/console and it will get to work!
 
+Disclaimer: if you haven't worked with the terminal/console on your computer before, this part may be a little tricky at first. But once you get it, it should be a lot easier.
+
+**Overall Process:**
+1. Open the terminal/console application ('Terminal' on MacOS & 'Console' on Windows)
+2. Navigate to the folder for this project (see below for explanation)
+3. Run the program (see below)
+
+## 1. Open the terminal/console application
+- on MacOs: Cmd+Space -> opens spotlight search. type "Terminal" and enter
+- on Windows: ...
+
+## 2. Navigate to the folder for this project
+
+## 3. Run the program
+
