@@ -111,8 +111,8 @@ Disclaimer: if you haven't worked with the terminal/console on your computer bef
 
 **Overall Process:**
 1. Open the terminal/console application
-2. Navigate to the folder for this project (see [below](#2-navigate-to-the-folder-for-this-project) for explanation)
-3. Run the program (see [below](#3-run-the-program))
+2. Navigate to the folder for this project (see below for explanation)
+3. Run the program (see below)
 
 ## 1. Open the terminal/console application
 **MacOS:** Cmd+Space -> opens spotlight search. Type "Terminal" and enter
