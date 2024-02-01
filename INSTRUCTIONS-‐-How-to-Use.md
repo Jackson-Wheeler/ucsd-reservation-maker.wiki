@@ -1,4 +1,4 @@
-Instructions for how to run the UCSD-Reservation-Maker program.
+Instructions for how to configure and run the UCSD Reservation Maker program.
 
 Three steps:
 1. [env file](#env-file)
