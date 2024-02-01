@@ -41,6 +41,8 @@ Because you just downloaded a program from the internet, you need to give it per
     - In the "Windows protected your PC" pop-up click `More info` & then `Run Anyway`
     - you can safely close the screen that popped up
 2. Allow permissions to `make-reservation` (the program itself)
+    - navigate back to inside the main folder
+    - repeat the previous step but with `make-reservation` instead
 
 **Running the Program:**
 
