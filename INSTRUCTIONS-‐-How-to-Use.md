@@ -3,7 +3,7 @@ Instructions for how to run the UCSD-Reservation-Maker program.
 Three steps:
 1. [env file](#env-file)
 2. [config.yaml file](#configyaml-file)
-3. [make-reservation](#run-make-reservation)
+3. [make-reservation](#make-reservation)
 
 # `env` file
 **Summary:** add your OneStop login information to the `env` file
@@ -107,18 +107,30 @@ It's time to run our program!
 
 **Summary**: run `make-reservation` from the terminal/console and it will get to work!
 
-Disclaimer: if you haven't worked with the terminal/console on your computer before, this part may be a little tricky at first. But once you get it, it should be a lot easier.
+Disclaimer: if you haven't worked with the terminal/console on your computer before, this part may be a little tricky at first.
 
 **Overall Process:**
-1. Open the terminal/console application ('Terminal' on MacOS & 'Console' on Windows)
-2. Navigate to the folder for this project (see below for explanation)
-3. Run the program (see below)
+1. Open the terminal/console application
+2. Navigate to the folder for this project (see [below](#2-navigate-to-the-folder-for-this-project) for explanation)
+3. Run the program (see [below](#3-run-the-program))
 
 ## 1. Open the terminal/console application
-- on MacOs: Cmd+Space -> opens spotlight search. type "Terminal" and enter
-- on Windows: ...
+**MacOS:** Cmd+Space -> opens spotlight search. Type "Terminal" and enter
+
+**Windows:** Open the Command Prompt application
 
 ## 2. Navigate to the folder for this project
+Most likely when you open the terminal/console you will be located at your home directory. You can then use the `cd` command to navigate to the directory (folder) where the downloaded UCSD-Reservation-Maker program is. Navigate into the program's folder.
+
+Call me if you need help! :)
 
 ## 3. Run the program
+On **MacOS** or **Linux** run the following command:
+```sh
+./make-reservation
+```
 
+On **Windows** run the following command:
+```sh
+make-reservation.exe
+```
