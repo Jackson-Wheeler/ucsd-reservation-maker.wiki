@@ -1,4 +1,4 @@
-From this page you can download the UCSD-Reservation-Maker program. Find the heading matching your computer's platform.
+From this page you can download the UCSD-Reservation-Maker program. Make sure to download the file corresponding to your computer's platform.
 
 # V1.0 (Latest - 1/31/2024)
 This version of the program, when run, will go onto reservations.ucsd.edu and can make reservations for the user according to what is listed in the provided configuration file.
