@@ -1,5 +1,5 @@
 # V1.0 (Latest - 1/31/2024)
-This version of the program, when run, will go onto reservations.ucsd.edu and can make reservations for the user according to what is listed in the configuration file.
+This version of the program, when run, will go onto reservations.ucsd.edu and can make reservations for the user according to what is listed in the provided configuration file.
 
 Only bookings of type "Study Rooms & Open Desk" are currently supported (i.e. Price Center study rooms and the Port of Long Beach room)
 
