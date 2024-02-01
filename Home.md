@@ -7,5 +7,7 @@ This is a command line program which, given a configuration file detailing the t
 
 ### Links
 [Download-Page](Download-Page)
+
 [INSTRUCTIONS-‐-Allow-Permissions](INSTRUCTIONS-‐-Allow-Permissions)
+
 [INSTRUCTIONS-‐-How-to-Use](INSTRUCTIONS-‐-How-to-Use)
