@@ -1,4 +1,4 @@
-# (Latest) V1.0 (1/31/2024)
+# V1.0 (Latest - 1/31/2024)
 version description
 
 ## MacOS x86_64 (Intel Chip)
