@@ -103,3 +103,7 @@ reservation_times:
 
 
 # `make-reservation`
+It's time to run our program!
+
+**Summary**: run `make-reservation` from the terminal/console and it will get to work!
+
