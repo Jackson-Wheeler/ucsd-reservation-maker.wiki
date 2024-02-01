@@ -29,13 +29,17 @@ Finally, see [INSTRUCTIONS-‐-How-to-Use](INSTRUCTIONS-‐-How-to-Use) for how 
 # Windows
 **Basics:**
 1. If you have not already downloaded the .zip file, do so first: [Download-Page](Download-Page)
-2. After saving the .zip file, navigate to it and open it up (uncompress it)
+2. After saving the .zip file, navigate to it and uncompress it (right-click -> extract all)
 3. Enter into the folder
 
 **Allowing Permissions:**
 
 Because you just downloaded a program from the internet, you need to give it permission to execute, if that is what you want it to do.
 1. Allow permissions to `driver/chromedriver` (the automated chrome browser)
+    - open the `driver` folder
+    - double click `chromedriver` to open it
+    - In the "Windows protected your PC" pop-up click `More info` & then `Run Anyway`
+    - you can safely close the screen that popped up
 2. Allow permissions to `make-reservation` (the program itself)
 
 **Running the Program:**
