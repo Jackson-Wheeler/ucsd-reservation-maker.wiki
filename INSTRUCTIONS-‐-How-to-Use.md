@@ -98,7 +98,7 @@ reservation_times:
 # --- End of Reservation Dates & Times ---
 ```
 --------------
-The above configuration file will result in the program making three reservations (on the days and times listed), attempting to reserve rooms in order of the room preference order list (highest preference at top), and using the values in the reservation details section to fill in the reservation details for each booking.
+**Result of example file:** The above configuration file will result in the program making three reservations (on the days and times listed), attempting to reserve rooms in order of the room preference order list (highest preference at top), and using the values in the reservation details section to fill in the reservation details for each booking.
 
 
 
