@@ -3,8 +3,6 @@ These instructions explain how to allow the proper permissions in order to use t
 Find the instructions corresponding to your computer's operating system.
 
 # MacOS (all types)
-A few setup steps are necessary to allow the proper permissions for the program to run.
-
 **Basics:**
 1. If you have not already downloaded the .zip file, do so first: [Download-Page](Download-Page)
 2. After saving the .zip file, navigate to it and open it up by double clicking it
