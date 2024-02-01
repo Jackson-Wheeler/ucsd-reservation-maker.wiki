@@ -5,7 +5,7 @@ version description
 1. Follow link to the file: [UCSD-Reservation-Maker.zip](https://github.com/Jackson-Wheeler/ucsd-reservation-maker/blob/v1.0/dist/mac-x64/UCSD-Reservation-Maker.zip)
 2. Download file by clicking download button on top right: 
 ![how-to-download](https://github.com/Jackson-Wheeler/ucsd-reservation-maker/assets/69019158/13bdae02-3b34-45c9-a228-b6ac1fd58300)
-3. Follow [INSTRUCTIONS ‐ SET UP](INSTRUCTIONS-‐-SET-UP)
+3. Follow [INSTRUCTIONS ‐ SET UP](INSTRUCTIONS-‐-SET-UP#macos-all-types)
 
 ## MacOS ARM (New M-Chip - Apple Silicon)
 [file link](https://github.com/Jackson-Wheeler/ucsd-reservation-maker/blob/v1.0/dist/mac-arm64/UCSD-Reservation-Maker.zip)
