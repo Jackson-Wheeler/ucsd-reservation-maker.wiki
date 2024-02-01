@@ -1,6 +1,6 @@
-These set up instructions are mainly for allowing the proper permissions in order to run this program. 
+These instructions explain how to allow the proper permissions in order to use this program.
 
-Find the setup instructions corresponding to your computer's operating system.
+Find the instructions corresponding to your computer's operating system.
 
 # MacOS (all types)
 A few setup steps are necessary to allow the proper permissions for the program to run.
