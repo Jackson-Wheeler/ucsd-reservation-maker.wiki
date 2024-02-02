@@ -5,6 +5,9 @@ This version of the program, when run, will go onto reservations.ucsd.edu and ca
 
 Only bookings of type "Study Rooms & Open Desk" are currently supported (i.e. Price Center study rooms and the Port of Long Beach room mainly)
 
+**Updates**:
+- v1.0.1 (2/2/2024) - fixed start time entry bug
+
 ## MacOS x86_64 (Intel Chip)
 1. Follow link to the file: [UCSD-Reservation-Maker.zip](https://github.com/Jackson-Wheeler/ucsd-reservation-maker/blob/v1.0/dist/mac-x64/UCSD-Reservation-Maker.zip)
 2. Download file by clicking download button on top right: 
