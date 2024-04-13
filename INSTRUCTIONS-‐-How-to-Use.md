@@ -18,7 +18,7 @@ PASSWORD="password1234"
 ```
 --------------
 
-
+Note that for this program to work, you need to have a OneStop account specific to the reservation page. The script is not made to sign in through UCSD SSO. So you will need to create a specific password for Reservation website login for this program to be able to sign in & make reservations for you.
 
 # `config.yaml` file
 **Summary:** `config.yaml` is where you tell the program what reservations to make and the details of those reservations.
