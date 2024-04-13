@@ -125,12 +125,24 @@ Most likely when you open the terminal/console you will be located at your home 
 Call me if you need help! :)
 
 ## 3. Run the program
-On **MacOS** or **Linux** run the following command:
+### ***MacOS*** or ***Linux***
+For the default room reservation functionality, run the following command:
 ```sh
-./make-reservation
+./make-reservation -r
 ```
 
-On **Windows** run the following command:
+For opening the room reservation page without yet making a reservation, run the following command:
 ```sh
-make-reservation.exe
+./make-reservation -o
+```
+
+### ***Windows***
+For the default room reservation functionality, run the following command:
+```sh
+make-reservation.exe -r
+```
+
+For opening the room reservation page without yet making a reservation, run the following command:
+```sh
+make-reservation.exe -o
 ```
