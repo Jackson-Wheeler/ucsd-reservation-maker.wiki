@@ -125,24 +125,31 @@ Most likely when you open the terminal/console you will be located at your home 
 Call me if you need help! :)
 
 ## 3. Run the program
-### ***MacOS*** or ***Linux***
-For the default room reservation functionality, run the following command:
-```sh
-./make-reservation -r
-```
+### Run Options
+There are two modes that you can run the program in.
 
+Modes:
+- `-o` (open): open reservations page (logs in and opens the 'Reserve Space' view at the date and time of the first reservation in the config file). Does not make any reservations. Purpose: for viewing what dates and times are available.
+- `-r` (run): make reservations according to the configuration file (`config.yaml`). It logs in, creates reservations at the times and with the room preference order provided in that configuration file.
+
+### ***MacOS*** or ***Linux***
 For opening the room reservation page without yet making a reservation, run the following command:
 ```sh
 ./make-reservation -o
 ```
 
-### ***Windows***
-For the default room reservation functionality, run the following command:
+For the actual room reservation functionality, run the following command:
 ```sh
-make-reservation.exe -r
+./make-reservation -r
 ```
 
+### ***Windows***
 For opening the room reservation page without yet making a reservation, run the following command:
 ```sh
 make-reservation.exe -o
+```
+
+For the actual room reservation functionality, run the following command:
+```sh
+make-reservation.exe -r
 ```
