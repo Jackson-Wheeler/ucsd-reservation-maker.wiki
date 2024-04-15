@@ -11,3 +11,7 @@ This is a command line program which, given a configuration file detailing the t
 [INSTRUCTIONS-‐-Allow-Permissions](INSTRUCTIONS-‐-Allow-Permissions)
 
 [INSTRUCTIONS-‐-How-to-Use](INSTRUCTIONS-‐-How-to-Use)
+
+### 🎥 Demo Video (if you don't want to read the instructions 👀)
+https://youtu.be/JB4Kq-glAQ0
+
